@@ -1,0 +1,15 @@
+# Build files
+*.zip
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+
+# Temporary files
+*.tmp
+*.temp
