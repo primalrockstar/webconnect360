@@ -25,30 +25,32 @@ body {
 
 /* ===== CSS CUSTOM PROPERTIES ===== */
 :root {
-    /* Colors - ProMedix Medical/Tech Theme (ChapterFlashEMT Exact Match) */
-    --primary-bg: hsl(222, 72%, 3%);
-    --secondary-bg: hsl(222, 46%, 7%);
-    --accent-bg: hsl(223, 46%, 7%);
+    /* Colors - WebConnect360 Rebrand (Black/Cyan/Purple/Orange/Gold) */
+    --primary-bg: #000000;
+    --secondary-bg: #0a0a0a;
+    --accent-bg: #111111;
     
     /* Glassmorphism */
-    --glass-bg: rgba(10, 14, 26, 0.8);
-    --glass-border: hsl(212, 88%, 58%, 0.35);
+    --glass-bg: rgba(20, 20, 20, 0.8);
+    --glass-border: rgba(0, 229, 255, 0.2);
     --glass-blur: 20px;
     
     /* Brand Colors */
-    --primary-color: hsl(188, 100%, 62%); /* Brand Cyan */
-    --secondary-color: hsl(266, 84%, 68%); /* Brand Purple */
-    --accent-color: hsl(205, 92%, 62%); /* Brand Blue */
-    --text-primary: hsl(213, 32%, 96%);
-    --text-secondary: hsl(220, 16%, 74%);
-    --text-muted: hsl(220, 16%, 74%);
+    --primary-color: #00E5FF; /* Cyan/Light Blue */
+    --secondary-color: #9D00FF; /* Violet/Purple */
+    --accent-color: #FF9100; /* Orange */
+    --highlight-color: #FFD600; /* Yellow/Gold */
+    
+    --text-primary: #ffffff;
+    --text-secondary: #cccccc;
+    --text-muted: #999999;
     
     /* Gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(188, 100%, 62%) 0%, hsl(212, 88%, 58%) 100%); /* Cyan to Blue */
-    --gradient-secondary: linear-gradient(135deg, hsl(266, 84%, 68%) 0%, hsl(318, 82%, 68%) 100%); /* Purple to Magenta */
-    --gradient-accent: linear-gradient(135deg, hsl(205, 92%, 62%) 0%, hsl(188, 100%, 62%) 100%); /* Blue to Cyan */
-    --gradient-bg: radial-gradient(circle at 15% 20%, hsl(188, 100%, 62%, 0.15), transparent 55%),
-                   radial-gradient(circle at 85% 80%, hsl(266, 84%, 68%, 0.15), transparent 55%);
+    --gradient-primary: linear-gradient(135deg, #00E5FF 0%, #9D00FF 100%); /* Cyan to Purple */
+    --gradient-secondary: linear-gradient(135deg, #FF9100 0%, #FFD600 100%); /* Orange to Gold */
+    --gradient-accent: linear-gradient(135deg, #00E5FF 0%, #9D00FF 100%); /* Mirroring sphere */
+    --gradient-bg: radial-gradient(circle at 15% 20%, rgba(0, 229, 255, 0.15), transparent 55%),
+                   radial-gradient(circle at 85% 80%, rgba(157, 0, 255, 0.15), transparent 55%);
     --gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
     
     /* Spacing */
