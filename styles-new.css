@@ -25,29 +25,30 @@ body {
 
 /* ===== CSS CUSTOM PROPERTIES ===== */
 :root {
-    /* Colors - ProMedix Medical/Tech Theme (ChapterFlashEMT Inspired) */
-    --primary-bg: #0f172a; /* Slate 900 */
-    --secondary-bg: #1e293b; /* Slate 800 */
-    --accent-bg: #020617; /* Slate 950 */
+    /* Colors - ProMedix Medical/Tech Theme (ChapterFlashEMT Exact Match) */
+    --primary-bg: hsl(222, 72%, 3%);
+    --secondary-bg: hsl(222, 46%, 7%);
+    --accent-bg: hsl(223, 46%, 7%);
     
     /* Glassmorphism */
-    --glass-bg: rgba(15, 23, 42, 0.7);
-    --glass-border: rgba(255, 255, 255, 0.1);
-    --glass-blur: 12px;
+    --glass-bg: rgba(10, 14, 26, 0.8);
+    --glass-border: hsl(212, 88%, 58%, 0.35);
+    --glass-blur: 20px;
     
     /* Brand Colors */
-    --primary-color: #38bdf8; /* Sky 400 */
-    --secondary-color: #34d399; /* Emerald 400 */
-    --accent-color: #fb7185; /* Rose 400 */
-    --text-primary: #f8fafc; /* Slate 50 */
-    --text-secondary: #94a3b8; /* Slate 400 */
-    --text-muted: #64748b; /* Slate 500 */
+    --primary-color: hsl(188, 100%, 62%); /* Brand Cyan */
+    --secondary-color: hsl(266, 84%, 68%); /* Brand Purple */
+    --accent-color: hsl(205, 92%, 62%); /* Brand Blue */
+    --text-primary: hsl(213, 32%, 96%);
+    --text-secondary: hsl(220, 16%, 74%);
+    --text-muted: hsl(220, 16%, 74%);
     
     /* Gradients */
-    --gradient-primary: linear-gradient(135deg, #22d3ee 0%, #3b82f6 100%); /* Cyan to Blue */
-    --gradient-secondary: linear-gradient(135deg, #34d399 0%, #10b981 100%); /* Emerald */
-    --gradient-accent: linear-gradient(135deg, #fb7185 0%, #e11d48 100%); /* Rose */
-    --gradient-bg: linear-gradient(to bottom right, #0f172a, #1e293b, #0f172a);
+    --gradient-primary: linear-gradient(135deg, hsl(188, 100%, 62%) 0%, hsl(212, 88%, 58%) 100%); /* Cyan to Blue */
+    --gradient-secondary: linear-gradient(135deg, hsl(266, 84%, 68%) 0%, hsl(318, 82%, 68%) 100%); /* Purple to Magenta */
+    --gradient-accent: linear-gradient(135deg, hsl(205, 92%, 62%) 0%, hsl(188, 100%, 62%) 100%); /* Blue to Cyan */
+    --gradient-bg: radial-gradient(circle at 15% 20%, hsl(188, 100%, 62%, 0.15), transparent 55%),
+                   radial-gradient(circle at 85% 80%, hsl(266, 84%, 68%, 0.15), transparent 55%);
     --gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
     
     /* Spacing */
