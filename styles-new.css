@@ -784,6 +784,18 @@ body {
     animation-delay: -3s;
 }
 
+.card-3 {
+    top: 10%;
+    left: 20%;
+    animation: float-card 8s ease-in-out infinite 2s;
+}
+
+.card-4 {
+    bottom: 15%;
+    right: 5%;
+    animation: float-card 7.5s ease-in-out infinite 1.5s;
+}
+
 @keyframes float-left {
     0%, 100% { transform: translateY(0px) rotate(0deg); }
     50% { transform: translateY(-20px) rotate(2deg); }
@@ -2371,6 +2383,12 @@ section {
     top: 10%;
     left: 20%;
     animation: float-card 8s ease-in-out infinite 2s;
+}
+
+.card-4 {
+    bottom: 15%;
+    right: 5%;
+    animation: float-card 7.5s ease-in-out infinite 1.5s;
 }
 
 .card-icon {
