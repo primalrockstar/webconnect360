@@ -25,25 +25,25 @@ body {
 
 /* ===== CSS CUSTOM PROPERTIES ===== */
 :root {
-    /* Colors */
+    /* Colors - ProMedix Medical/Tech Theme */
     --primary-bg: #0a0a0a;
-    --secondary-bg: #151515;
-    --accent-bg: #1a1a1a;
-    --glass-bg: rgba(255, 255, 255, 0.05);
+    --secondary-bg: #0f172a; /* Slate 900 */
+    --accent-bg: #1e293b; /* Slate 800 */
+    --glass-bg: rgba(15, 23, 42, 0.6);
     --glass-border: rgba(255, 255, 255, 0.1);
     
-    --primary-color: #ff6b35;
-    --secondary-color: #4ecdc4;
-    --accent-color: #ffd23f;
+    --primary-color: #0ea5e9; /* Sky 500 - Medical Blue */
+    --secondary-color: #10b981; /* Emerald 500 - Medical Green */
+    --accent-color: #f43f5e; /* Rose 500 - Emergency Red */
     --text-primary: #ffffff;
-    --text-secondary: #b3b3b3;
-    --text-muted: #666666;
+    --text-secondary: #94a3b8; /* Slate 400 */
+    --text-muted: #64748b; /* Slate 500 */
     
     /* Gradients */
-    --gradient-primary: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
-    --gradient-secondary: linear-gradient(135deg, #4ecdc4 0%, #44a08d 100%);
-    --gradient-accent: linear-gradient(135deg, #ffd23f 0%, #ff6b35 100%);
-    --gradient-bg: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+    --gradient-primary: linear-gradient(135deg, #0ea5e9 0%, #3b82f6 100%);
+    --gradient-secondary: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    --gradient-accent: linear-gradient(135deg, #f43f5e 0%, #e11d48 100%);
+    --gradient-bg: linear-gradient(135deg, #0a0a0a 0%, #0f172a 100%);
     --gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%);
     
     /* Spacing */
@@ -1126,6 +1126,12 @@ section {
     line-height: 1.6;
 }
 
+.portfolio-categories {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3xl);
+}
+
 /* ===== TECH SECTION ===== */
 .tech-section {
     background: var(--secondary-bg);
@@ -1214,15 +1220,196 @@ section {
     -webkit-backdrop-filter: blur(10px);
 }
 
+.portfolio-card {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-xl);
+    transition: all var(--transition-base);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.portfolio-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: var(--gradient-primary);
+    opacity: 0;
+    transition: opacity var(--transition-base);
+}
+
+.portfolio-card:hover {
+    transform: translateY(-5px);
+    background: rgba(30, 41, 59, 0.7); /* Slightly lighter glass on hover */
+    border-color: rgba(255, 255, 255, 0.2);
+    box-shadow: var(--shadow-xl), 0 0 20px rgba(14, 165, 233, 0.1);
+}
+
+.portfolio-card:hover::before {
+    opacity: 1;
+}
+
 .project-card:hover {
     transform: translateY(-5px);
     background: var(--glass-border);
     box-shadow: var(--shadow-lg);
 }
 
+.card-header {
+    margin-bottom: var(--space-lg);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-md);
+    flex-wrap: wrap;
+    gap: var(--space-xs);
+}
+
+.project-type {
+    font-size: var(--font-size-xs);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.status-pill {
+    font-size: var(--font-size-xs);
+    padding: 4px 8px;
+    border-radius: var(--radius-full);
+    font-weight: 600;
+}
+
+.status-live {
+    background: rgba(16, 185, 129, 0.2);
+    color: #10b981;
+    border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.status-enterprise {
+    background: rgba(14, 165, 233, 0.2);
+    color: #0ea5e9;
+    border: 1px solid rgba(14, 165, 233, 0.3);
+}
+
+.status-phase {
+    background: rgba(244, 63, 94, 0.2);
+    color: #f43f5e;
+    border: 1px solid rgba(244, 63, 94, 0.3);
+}
+
+.card-title {
+    font-size: var(--font-size-2xl);
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: var(--space-xs);
+}
+
+.card-subtitle {
+    color: var(--text-secondary);
+    font-size: var(--font-size-base);
+    line-height: 1.5;
+}
+
+.card-body {
+    flex-grow: 1;
+    margin-bottom: var(--space-lg);
+}
+
+.feature-list {
+    list-style: none;
+    margin-top: var(--space-md);
+}
+
+.feature-list li {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-xs);
+    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+.check-icon {
+    color: var(--secondary-color);
+    font-weight: bold;
+}
+
+.card-actions {
+    margin-top: auto;
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--glass-border);
+}
+
+.card-link {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-xs);
+    transition: color var(--transition-base);
+}
+
+.card-link:hover {
+    color: var(--text-primary);
+}
+
 .project-card.featured {
     border: 2px solid var(--primary-color);
     box-shadow: var(--shadow-glow);
+}
+
+.category-header {
+    margin-bottom: var(--space-xl);
+    text-align: left;
+    border-left: 4px solid var(--primary-color);
+    padding-left: var(--space-lg);
+}
+
+.category-pill {
+    display: inline-block;
+    background: rgba(14, 165, 233, 0.1);
+    color: var(--primary-color);
+    padding: 4px 12px;
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    margin-bottom: var(--space-xs);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.category-title {
+    font-size: var(--font-size-3xl);
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: var(--space-xs);
+}
+
+.category-description {
+    color: var(--text-secondary);
+    font-size: var(--font-size-lg);
+    max-width: 800px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: var(--space-xl);
+    margin-bottom: var(--space-3xl);
 }
 
 .project-header {
