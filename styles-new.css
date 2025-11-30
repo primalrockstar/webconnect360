@@ -707,7 +707,7 @@ body {
     display: block;
     font-size: var(--font-size-3xl);
     font-weight: 800;
-    color: var(--primary-color);
+    color: var(--accent-color); /* Orange */
     line-height: 1;
     margin-bottom: var(--space-xs);
 }
@@ -889,14 +889,15 @@ body {
 }
 
 .btn-primary {
-    background: var(--gradient-primary);
-    color: white;
+    background: var(--gradient-secondary); /* Changed to Orange/Gold to match "360" accent */
+    color: black; /* Better contrast on Gold */
     box-shadow: var(--shadow-lg);
+    font-weight: 700;
 }
 
 .btn-primary:hover {
     transform: translateY(-2px);
-    box-shadow: var(--shadow-xl);
+    box-shadow: 0 10px 20px rgba(255, 145, 0, 0.3); /* Orange glow */
 }
 
 .btn-secondary {
@@ -914,13 +915,13 @@ body {
 
 .btn-outline {
     background: transparent;
-    color: var(--primary-color);
-    border: 2px solid var(--primary-color);
+    color: var(--accent-color); /* Orange */
+    border: 2px solid var(--accent-color);
 }
 
 .btn-outline:hover {
-    background: var(--primary-color);
-    color: white;
+    background: var(--accent-color);
+    color: black;
     transform: translateY(-2px);
 }
 
@@ -964,7 +965,7 @@ section {
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 2px;
-    color: var(--primary-color);
+    color: var(--accent-color); /* Orange */
     margin-bottom: var(--space-sm);
 }
 
